@@ -88,12 +88,6 @@ const nextConfig: NextConfig = {
         destination: '/tools/text',
         permanent: true,
       },
-      // Changeloom story links: the Android app opens them (App Links); anyone else gets the Play Store.
-      {
-        source: '/s/:id(\\d+)',
-        destination: 'https://play.google.com/store/apps/details?id=dev.changeloom.android',
-        permanent: false,
-      },
     ];
   },
 
